@@ -51,11 +51,12 @@ Este proyecto porta un motor de renderizado de malla de alambre (*wireframe*) tr
    * Desde el *Library Manager* de Arduino IDE, instalar las librerías **Adafruit SSD1306** y **Adafruit GFX Library**.
 
 2. **Configuración de la Placa en Arduino IDE:**
+   * Crear una carpeta con el nombre `proyectoesp` y agregar todos los archivos del repositorio dentro.
    * Abrir el archivo `proyectoesp.ino`.
    * Seleccionar **Tools > Board > esp32 > ESP32S3 Dev Module** (o *Waveshare ESP32-S3-Zero*).
    * Habilitar **Tools > USB CDC On Boot > Enabled** para visualizar las estadísticas matemáticas por el Monitor Serie a `115200 baud`.
 
-3. **Carga al Microcontrolador:**
+4. **Carga al Microcontrolador:**
    * Conectar la tarjeta vía USB-C, seleccionar el puerto COM correspondiente y presionar **Upload** (`→`).
    * El cubo 3D comenzará a rotar automáticamente sobre los ejes X e Y en la pantalla OLED.
 
