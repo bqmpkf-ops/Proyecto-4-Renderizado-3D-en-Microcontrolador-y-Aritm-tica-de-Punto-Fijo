@@ -22,7 +22,6 @@ Este proyecto porta un motor de renderizado de malla de alambre (*wireframe*) tr
 ├── fixed_math.S         # Implementación en ensamblador Xtensa LX7 (asm_add, asm_sub, asm_mult, asm_divide)
 ├── model.h / model.c    # Definición estática en memoria (hardcoded) de los vértices y aristas del cubo
 ├── renderer.h / renderer.c # Rotaciones 3D, proyección en perspectiva y rasterización de líneas (Bresenham)
-└── media/               # Evidencia fotográfica y de video del funcionamiento en hardware
 ```
 
 ---
