@@ -71,4 +71,4 @@ Este proyecto porta un motor de renderizado de malla de alambre (*wireframe*) tr
 
 ## Evidencia de Funcionamiento
 
-*(Agregar aquí enlace o vista previa de las fotos/video del cubo rotando en la pantalla OLED).*
+[*Link Evidencia*](https://estudianteccr-my.sharepoint.com/:f:/g/personal/b_quiros_1_estudiantec_cr/IgBT9YhKyVbZQ4yEiFFz2doNAUtvADctYcC_pr1B_8oBig8?e=JVJwZx)
