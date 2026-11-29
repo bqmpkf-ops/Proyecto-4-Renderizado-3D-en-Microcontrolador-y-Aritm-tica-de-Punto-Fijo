@@ -52,7 +52,7 @@ Este proyecto porta un motor de renderizado de malla de alambre (*wireframe*) tr
 
 2. **Configuración de la Placa en Arduino IDE:**
    * Abrir el archivo `proyectoesp.ino`.
-   * Seleccionar **Tools > Board > esp32 > ESP32S3 Dev Module** (o *Waveshare ESP32-S3*).
+   * Seleccionar **Tools > Board > esp32 > ESP32S3 Dev Module** (o *Waveshare ESP32-S3-Zero*).
    * Habilitar **Tools > USB CDC On Boot > Enabled** para visualizar las estadísticas matemáticas por el Monitor Serie a `115200 baud`.
 
 3. **Carga al Microcontrolador:**
