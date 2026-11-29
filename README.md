@@ -37,7 +37,7 @@ Este proyecto porta un motor de renderizado de malla de alambre (*wireframe*) tr
 | Pin Pantalla OLED | Pin ESP32-S3 Super Mini | Descripción |
 | :--- | :--- | :--- |
 | **GND** | **GND** | Tierra común |
-| **VCC** | **3V3** | Alimentación de 3.3 V |
+| **VCC** | **5V** | Alimentación de 5 V |
 | **SDA** | **GPIO 8** | Línea de datos I2C |
 | **SCL** | **GPIO 9** | Línea de reloj I2C |
 
